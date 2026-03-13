@@ -50,7 +50,9 @@ src
  └── main.jsx
 ```
 
-Live Link:-https://pt6cwv-3000.csb.app/
+## Live Demo
+
+https://pt6cwv-3000.csb.app/
 ---
 
 ## 🎯 Purpose
